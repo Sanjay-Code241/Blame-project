@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+.dark-theme {
+  @apply bg-gray-900 text-white;
+  background-color: #121212;
+  table {
+    color: initial;
+  }
+  form {
+    color: initial;
+  }
+}
